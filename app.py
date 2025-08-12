@@ -1,7 +1,7 @@
 from flask import Flask, render_template, request, jsonify
 import google.generativeai as genai
 
-app = Flask(__name__)
+app = Flask(__name__) 
 
 # Configure Gemini API
 genai.configure(api_key="AIzaSyDS1336LlHoyxTfvkJCgRRl4cpO34jtfl4")
