@@ -1,10 +1,11 @@
+import os
 from flask import Flask, render_template, request, jsonify
 import google.generativeai as genai 
 
 app = Flask(__name__) 
 
 # Configure Gemini API
-genai.configure(api_key="AIzaSyDS1336LlHoyxTfvkJCgRRl4cpO34jtfl4")
+genai.configure(api_key=os.environ.get("GEMINI_API_KEY", "YOUR_GEMINI_API_KEY"))
 model = genai.GenerativeModel("gemini-2.0-flash") 
 
 # ------------------------- AI ROUTES -------------------------
